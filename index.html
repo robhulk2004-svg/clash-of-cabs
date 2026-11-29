@@ -14,6 +14,8 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Clash of Cab's">
+<!-- « Installer le jeu » : Chrome, Edge et Android proposent l'installation très tôt ; on garde leur offre pour notre bouton (ui/install.js) -->
+<script>window.addEventListener('beforeinstallprompt', function (e) { e.preventDefault(); window.__bip = e; });</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@700;800;900&display=swap">
@@ -85,6 +87,10 @@
       <button class="iconbtn" id="soundBtn" type="button" aria-label="Couper la musique">
         <svg class="on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M16.5 8.5a5 5 0 0 1 0 7"/><path d="M19 6a8.5 8.5 0 0 1 0 12"/></svg>
         <svg class="off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M17 9l5 6M22 9l-5 6"/></svg>
+      </button>
+      <button class="iconbtn install-btn" id="installBtn" type="button" hidden>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v11"/><path d="M7.5 9.5 12 14l4.5-4.5"/><path d="M4 15v3.5A2.5 2.5 0 0 0 6.5 21h11a2.5 2.5 0 0 0 2.5-2.5V15"/></svg>
+        <span>Installer le jeu</span>
       </button>
     </section>
 
@@ -374,8 +380,20 @@
             <button class="btn btn-fraude" id="setFraude" type="button">♪ Mini-jeu Fraude ♪</button>
             <button class="btn btn-red" id="restartBtn" type="button">Recommencer la partie</button>
             <button class="btn btn-yellow" id="toTitle" type="button">Retour à l'écran titre</button>
+            <button class="btn btn-blue" id="setInstall" type="button" hidden>Installer le jeu</button>
             <button class="btn btn-blue" id="adminBtn" type="button" hidden>Mode admin</button>
             <p class="snote">Clash of Cab's · version 6.2 · projet pédagogique K5 · UE14 Gestion de cabinet</p>
+          </div>
+        </div>
+      </div>
+
+      <div id="install" class="modal" hidden>
+        <div class="dim" data-close="install"></div>
+        <div class="panel ins-panel" role="dialog" aria-modal="true" aria-labelledby="insTitle">
+          <div class="phead blue"><h2 id="insTitle">Installer le jeu</h2><button class="xbtn" type="button" data-close="install" aria-label="Fermer">✕</button></div>
+          <div class="sbody">
+            <ol class="ins-steps" id="insSteps"></ol>
+            <p class="snote">Le jeu s'ouvre ensuite en plein écran depuis son icône, comme une appli.</p>
           </div>
         </div>
       </div>

@@ -10,11 +10,13 @@ Jeu pédagogique de gestion de cabinet de kinésithérapie : du diplôme au cabi
 
 **Version 6.3 (le Kinédex) :** nouveau logo du jeu (l'icône de l'appli). Chaque bonne réponse à un passant rapporte **200 cartes Vitale** (leur compteur est dans la barre du haut, entre les pièces et la patientèle) ; avec **1 000 cartes Vitale**, on achète un **Coffre kiné** dans la boutique (onglet « Coffres »). Il s'ouvre avec la cinématique de Beast Brawl! (le coffre tombe, s'impatiente, tremble, s'ouvre, chaque carte tourne en 3D) : une nouvelle carte se fait attendre et arrive en or, une carte en double rapporte de l'XP. Le bouton **Kinédex** ouvre la collection : 22 cartes de personnages, toutes à collectionner (pas de rareté, pas d'amélioration), chaque coffre en contient 3 dont au moins une nouvelle tant qu'il en manque, une équipe de 8 cartes qu'on range en les faisant glisser, la fiche de chaque personnage avec son histoire, et des paliers récompensés. Quatre nouveaux personnages : **Doc Échografikos** (il ne répond jamais… sauf pour parler de son échographe à 500 000 €), **Sébastien Saccharose** (conseils de pédagogie tirés de nos cours, et surtout ne lui parlez pas de sucre), **Florent Céplula** (le tennis, rien que le tennis) qui passent en ville de temps en temps, et **Yan Ducachot**, le tortionnaire du cachot de l'Ordre et sa « roulette du plaisir » (une roue de Wartenberg), dont Pascale a très peur.
 
+**Version 6.4 :** bouton « Installer le jeu » sur l'écran titre et dans les Réglages : le jeu s'installe comme une appli sur ordinateur, Android, iPhone et iPad, sans passer par un store.
+
 **Le parcours :** démarches → remplacements chez Thomas Cassmoildeau (Mériniaque) et Julien Coulommiers (Maransin, à vélo) → assistanat chez Mathieu Motpourmot (La Réunion, en bateau) → ton propre cabinet à Mériniaque → missions chez Chad Cook (Michigan, en jet) et Suzie Taillebois (la Lune, en fusée).
 
 **Jouer :** https://robhulk2004-svg.github.io/clash-of-cabs/
 
-Sur téléphone, ouvrez le lien puis « Ajouter à l'écran d'accueil » (menu Partager sur iPhone, menu ⋮ sur Android). Le jeu s'installe comme une appli, en plein écran, et fonctionne ensuite sans connexion.
+**Installer le jeu comme une appli :** ouvrez le lien, puis touchez **« Installer le jeu »** sur l'écran titre (ou dans les Réglages). Sur ordinateur (Chrome, Edge) et sur Android, le navigateur installe le jeu en un clic ; sur iPhone et iPad, le bouton explique les trois gestes (Partager, puis « Sur l'écran d'accueil »). Le jeu s'ouvre ensuite en plein écran depuis son icône, comme une appli.
 
 ---
 
