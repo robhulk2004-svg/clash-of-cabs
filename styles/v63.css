@@ -195,3 +195,14 @@
 /* Yan et sa roulette, au cachot */
 #djYan{left:270px;top:800px;width:330px;height:96px;border-radius:28px}
 #djYan span{font-size:32px}
+
+/* « Installer le jeu » (ui/install.js): a pill next to the sound button on the title screen, and the how-to window */
+.iconbtn.install-btn{left:30px;bottom:30px;width:auto;height:78px;border-radius:39px;padding:0 30px 0 22px;display:flex;align-items:center;gap:12px;font:32px/1 var(--font-display);text-shadow:var(--o-sm)}
+.iconbtn.install-btn svg{width:38px;height:38px;flex:none}
+.title.intro .install-btn{animation:pop .8s ease-out 1.9s both}
+#install .panel{left:530px;top:245px;width:860px;height:560px}
+#install .sbody{gap:26px}
+.ins-steps{margin:6px 0 0;padding:0 0 0 1.4em;display:grid;gap:18px;font:800 30px/1.35 var(--font-body);color:var(--ink,#2b2350)}
+.ins-steps li::marker{font-family:var(--font-display);color:#2a6fd6}
+.ins-steps b{font-weight:900}
+.ins-ico{display:inline-block;width:1.1em;height:1.1em;vertical-align:-.18em;color:#2a6fd6}

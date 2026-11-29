@@ -56,6 +56,7 @@ import { Kdx } from './game/kinedex.js';
 import { CHEST_PRICE, CV_PER_RIGHT } from './data/kinedex.js';
 import { Admin } from './ui/admin.js';
 import { Splash } from './ui/splash.js';
+import './ui/install.js';
 
 /* ================= Main loop ================= */
 Object.assign(SCRIPTS, CONFRERE_SCRIPTS, CASTLE_SCRIPTS, DONJON_SCRIPTS, V5_SCRIPTS, V6_SCRIPTS, V7_SCRIPTS); let lastT = 0, saveT = 0;
