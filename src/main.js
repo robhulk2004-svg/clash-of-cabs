@@ -211,10 +211,12 @@ async function boot() {
   if (TEST) window.__coc = { Kdx, KxUI, Guests, G: () => G, setG: (g) => { replaceSave(g); persist(); }, state, Session, Room, Town, Shop, Decl, Board, Contracts, Letters, Month, Calls, Street, Career, Build, Hire, Intro, yearBooks, impot, dotation, Scenes, AudioSys, Quests, Talk, SCRIPTS, Castle, Day, Cam, Formation, Fraude, Donjon, Admin, Travel, Interior, Tribunal, Incidents, Cotation, Cpam, Market, Choice, need, showTown, Consult, Mine };
 }
 
-boot();
+/* The robhulk2004-svg.github.io link (the QR code of the trailer) is closed until the game is ready: index.html sends
+   it to bientot.html, and nothing starts here while the page is leaving */
+if (!window.__closed) boot();
 
 /* Installable app: offline cache (not on localhost, so that edits show up immediately while developing) */
-if ('serviceWorker' in navigator && !['localhost', '127.0.0.1'].includes(location.hostname)) {
+if (!window.__closed && 'serviceWorker' in navigator && !['localhost', '127.0.0.1'].includes(location.hostname)) {
   navigator.serviceWorker.register('sw.js').then((reg) => reg.update()).catch(() => {});
   /* a new version was installed while playing: reload once so that every file comes from the same version */
   let reloaded = false;

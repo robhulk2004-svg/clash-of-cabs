@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Clash of Cab's · Bientôt disponible</title>
+<meta name="description" content="Jeu pédagogique de gestion de cabinet de kinésithérapie : bientôt disponible.">
+<meta name="theme-color" content="#0b1226">
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/png" sizes="48x48" href="icons/favicon-48.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@800&display=swap">
+<!-- La page du lien robhulk2004-svg.github.io (celui du QR code de la bande-annonce), fermé tant que le jeu n'est pas prêt
+     (voir index.html). Pour rouvrir ce lien : retirer le test « __closed » de index.html, src/main.js et sw.js. -->
+<style>
+  *{box-sizing:border-box;margin:0}
+  html,body{height:100%}
+  body{min-height:100vh;min-height:100svh;display:flex;align-items:center;justify-content:center;padding:24px 16px;
+    background:radial-gradient(120% 90% at 50% 38%,#24407e 0%,#132551 45%,#0b1226 100%);color:#fff;
+    font-family:'Nunito',system-ui,sans-serif;text-align:center;overflow-x:hidden}
+  main{display:flex;flex-direction:column;align-items:center;gap:clamp(12px,3vh,22px);max-width:640px}
+  .logo{width:min(440px,78vw);height:auto;filter:drop-shadow(0 10px 22px rgba(0,0,0,.45));animation:bob 3.2s ease-in-out infinite}
+  h1{font-family:'Lilita One','Nunito',sans-serif;font-weight:400;font-size:clamp(34px,7vw,60px);line-height:1.05;letter-spacing:.5px;
+    color:#ffd84a;-webkit-text-stroke:2px #5a2a00;paint-order:stroke fill;text-shadow:0 4px 0 #5a2a00,0 8px 18px rgba(0,0,0,.45)}
+  p{font-size:clamp(16px,2.6vw,21px);line-height:1.45;max-width:30em;color:#e8eeff}
+  @keyframes bob{50%{transform:translateY(-6px)}}
+  @media (prefers-reduced-motion:reduce){.logo{animation:none}}
+  @media (max-height:460px){.logo{width:min(300px,50vw)}}
+</style>
+</head>
+<body>
+<main>
+  <img class="logo" src="assets/logo.webp" width="606" height="312" alt="Clash of Cab's">
+  <h1>Bientôt disponible&#8239;!</h1>
+  <p>Le jeu n’est pas encore ouvert au public. Encore un peu de patience&#8239;: rendez-vous très vite&#8239;!</p>
+</main>
+<script>
+  /* Sur le lien fermé, ceux qui avaient déjà ouvert le jeu l'ont peut-être gardé hors ligne : on retire le service worker et ses caches. */
+  if (location.hostname === 'robhulk2004-svg.github.io') {
+    try { if ('serviceWorker' in navigator) navigator.serviceWorker.getRegistrations().then(function (rs) { rs.forEach(function (r) { r.unregister(); }); }).catch(function () {}); } catch (e) {}
+    try { if (window.caches) caches.keys().then(function (ks) { ks.forEach(function (k) { caches.delete(k); }); }).catch(function () {}); } catch (e) {}
+  }
+</script>
+</body>
+</html>
