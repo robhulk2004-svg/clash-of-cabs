@@ -14,7 +14,7 @@ Jeu pédagogique de gestion de cabinet de kinésithérapie : du diplôme au cabi
 
 **Le parcours :** démarches → remplacements chez Thomas Cassmoildeau (Mériniaque) et Julien Coulommiers (Maransin, à vélo) → assistanat chez Mathieu Motpourmot (La Réunion, en bateau) → ton propre cabinet à Mériniaque → missions chez Chad Cook (Michigan, en jet) et Suzie Taillebois (la Lune, en fusée).
 
-**Jouer :** https://robhulk2004-svg.github.io/clash-of-cabs/
+**Jouer :** le jeu n'est pas encore ouvert au public. Le lien https://robhulk2004-svg.github.io/clash-of-cabs/ (celui du QR code de la bande-annonce) affiche « Bientôt disponible » ; pour tester en attendant, lancez le jeu sur votre ordinateur (voir « Travailler à plusieurs »).
 
 **Installer le jeu comme une appli :** ouvrez le lien, puis touchez **« Installer le jeu »** sur l'écran titre (ou dans les Réglages). Sur ordinateur (Chrome, Edge) et sur Android, le navigateur installe le jeu en un clic ; sur iPhone et iPad, le bouton explique les trois gestes (Partager, puis « Sur l'écran d'accueil »). Le jeu s'ouvre ensuite en plein écran depuis son icône, comme une appli.
 
@@ -84,7 +84,7 @@ tests/            test automatique qui joue une partie tout seul
 
 ## Travailler à plusieurs
 
-**Petite correction de texte :** directement sur github.com. Ouvrez le fichier, cliquez sur le crayon ✏️, modifiez, puis « Commit changes ». C'est en ligne une minute après.
+**Petite correction de texte :** directement sur github.com. Ouvrez le fichier, cliquez sur le crayon ✏️, modifiez, puis « Commit changes ». C'est publié une minute après (le lien du jeu étant fermé pour l'instant, testez sur votre ordinateur).
 
 **Modification plus importante :** chacun travaille sur sa propre **branche**, pour ne pas casser le jeu des autres :
 1. Créez une branche (par exemple `quetes-titulaire`).
